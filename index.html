@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidad — Nylux</title>
+  <style>
+    :root {
+      --bg: #0F0B1A;
+      --card: #19132B;
+      --border: #2A2145;
+      --accent: #A855F7;
+      --accent-2: #EC4899;
+      --text: #F9FAFB;
+      --muted: #A79EC4;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 2rem 1rem;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 2rem;
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 1.25rem;
+      margin-bottom: 1.75rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+    h1 {
+      margin: 0;
+      font-size: 1.75rem;
+      background: linear-gradient(90deg, var(--accent), var(--accent-2));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .lang-nav a {
+      color: var(--text);
+      text-decoration: none;
+      border: 1px solid var(--border);
+      padding: 0.35rem 0.75rem;
+      border-radius: 999px;
+      font-size: 0.875rem;
+      margin-left: 0.4rem;
+    }
+    .lang-nav a:hover { border-color: var(--accent); }
+    h2 {
+      color: var(--accent);
+      font-size: 1.15rem;
+      margin-top: 1.75rem;
+      margin-bottom: 0.5rem;
+    }
+    p, li { color: var(--muted); }
+    strong { color: var(--text); }
+    a { color: var(--accent-2); }
+    hr {
+      border: 0;
+      border-top: 1px solid var(--border);
+      margin: 3rem 0;
+    }
+    .meta { font-size: 0.9rem; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <div>
+        <h1>Nylux — Política de Privacidad</h1>
+        <div class="meta">Última actualización: 27 de diciembre de 2026</div>
+      </div>
+      <nav class="lang-nav">
+        <a href="#es">Español</a>
+        <a href="#en">English</a>
+      </nav>
+    </header>
+
+    <!-- ESPAÑOL -->
+    <section id="es">
+      <p>
+        <strong>Nylux</strong> es una aplicación gratuita de gestión de suscripciones y pagos periódicos diseñada bajo una arquitectura <strong>Local-First</strong>. Tu privacidad es un principio básico de la aplicación: no mostramos anuncios, no vendemos datos y no utilizamos rastreadores ni analítica externa.
+      </p>
+
+      <h2>1. Datos que almacena la aplicación</h2>
+      <p>
+        Toda la información que introduces en Nylux (nombres de suscripciones o gastos, importes, fechas de cobro o finalización, categorías, carpetas, etiquetas, historial de precios, ingresos mensuales y alias de métodos de pago) se guarda <strong>exclusivamente de forma local en tu dispositivo</strong> mediante una base de datos SQLite.
+      </p>
+      <p>
+        Nylux no solicita ni almacena números reales de tarjeta bancaria, códigos CVV, contraseñas bancarias ni números IBAN. Los métodos de pago funcionan únicamente como alias de texto definidos por el usuario.
+      </p>
+
+      <h2>2. Sin recopilación ni servidores propios</h2>
+      <p>
+        El desarrollador de Nylux no recopila, accede ni almacena en servidores propios ningún dato personal o financiero introducido en la aplicación. Tampoco se exige registro ni creación de cuenta para usar la aplicación.
+      </p>
+
+      <h2>3. Funciones opcionales con acceso a red o terceros</h2>
+      <ul>
+        <li>
+          <strong>Copia de seguridad en Google Drive (opcional):</strong> Si decides activar voluntariamente la copia de seguridad en la nube, la aplicación utiliza la API de Google Drive (carpeta privada <em>AppData</em>) autenticándote con tu propia cuenta de Google. La copia se guarda directamente en tu espacio privado de Google Drive y el desarrollador no tiene acceso a ella. Puedes revocar el permiso en cualquier momento desde los ajustes de tu cuenta de Google.
+        </li>
+        <li>
+          <strong>Iconos personalizados por URL (opcional):</strong> Si introduces manualmente una dirección URL para mostrar el icono de un servicio personalizado, tu dispositivo realizará una petición directa al servidor donde se aloja dicha imagen. Esa petición puede exponer tu dirección IP al servidor de terceros elegido por ti.
+        </li>
+      </ul>
+
+      <h2>4. Permisos del dispositivo</h2>
+      <ul>
+        <li><strong>Notificaciones locales:</strong> Utilizadas únicamente para recordarte próximos cobros de forma local en tu dispositivo, si decides activarlas.</li>
+        <li><strong>Autenticación biométrica (huella, rostro o PIN):</strong> Gestionada íntegramente por el sistema operativo Android. Nylux nunca lee ni almacena tus datos biométricos.</li>
+        <li><strong>Exportación e importación de archivos (JSON, CSV e .ics):</strong> El acceso a archivos se produce únicamente cuando seleccionas manualmente importar un extracto o copia de seguridad, o al exportar tus datos para guardarlos o abrirlos en otra aplicación (como tu calendario).</li>
+      </ul>
+
+      <h2>5. Conservación y eliminación de datos</h2>
+      <p>
+        Dado que todos tus datos residen en tu dispositivo, tienes control total sobre ellos. Puedes borrar todos los datos en cualquier momento desde <strong>Ajustes → Seguridad y datos → Borrar todos los datos</strong>, o desinstalando la aplicación. Si activaste la copia en Google Drive, puedes eliminarla desde los ajustes de aplicaciones conectadas en tu cuenta de Google Drive.
+      </p>
+
+      <h2>6. Privacidad de menores</h2>
+      <p>
+        Nylux no está dirigida a menores de 13 años y no recopila conscientemente información personal de menores.
+      </p>
+
+      <h2>7. Cambios en esta política</h2>
+      <p>
+        Si en futuras versiones se incorporan nuevas funcionalidades opcionales (como sincronización en la nube), esta política se actualizará antes de su lanzamiento indicando siempre la fecha de la última revisión.
+      </p>
+
+      <h2>8. Contacto</h2>
+      <p>
+        Si tienes cualquier duda sobre esta Política de Privacidad o sobre la aplicación, puedes escribir a:
+        <br />
+        <a href="mailto:nylux.support.rink547@passinbox.com">nylux.support.rink547@passinbox.com</a>
+      </p>
+    </section>
+
+    <hr />
+
+    <!-- ENGLISH -->
+    <section id="en">
+      <h1>Nylux — Privacy Policy</h1>
+      <div class="meta">Last updated: December 27, 2026</div>
+
+      <p>
+        <strong>Nylux</strong> is a free subscription and recurring payment manager built with a <strong>Local-First</strong> architecture. Your privacy is a core principle: we do not show ads, we do not sell data, and we do not use third-party analytics or trackers.
+      </p>
+
+      <h2>1. Data Stored by the App</h2>
+      <p>
+        All information you enter in Nylux (subscription or expense names, amounts, billing or end dates, categories, folders, tags, price history, monthly income, and payment method aliases) is stored <strong>exclusively locally on your device</strong> in an SQLite database.
+      </p>
+      <p>
+        Nylux never asks for or stores real credit/debit card numbers, CVV codes, banking credentials, or IBANs. Payment methods work solely as user-defined text aliases.
+      </p>
+
+      <h2>2. No Data Collection or Developer Servers</h2>
+      <p>
+        The developer of Nylux does not collect, access, or store any personal or financial data entered in the app on developer-owned servers. No account registration is required to use the app.
+      </p>
+
+      <h2>3. Optional Network &amp; Third-Party Features</h2>
+      <ul>
+        <li>
+          <strong>Google Drive Backup (optional):</strong> If you choose to enable cloud backup, the app uses the Google Drive API (private <em>AppData</em> folder) with your own Google account. Your backup is stored directly in your private Google Drive space, and the developer has no access to it. You may revoke access at any time from your Google account settings.
+        </li>
+        <li>
+          <strong>Custom Icon URLs (optional):</strong> If you manually enter a URL to display a custom service icon, your device will fetch the image directly from that external server, which may expose your IP address to the third-party host you selected.
+        </li>
+      </ul>
+
+      <h2>4. Device Permissions</h2>
+      <ul>
+        <li><strong>Local Notifications:</strong> Used solely to remind you of upcoming payments locally on your device, if enabled.</li>
+        <li><strong>Biometric Authentication (fingerprint, face, or PIN):</strong> Handled entirely by the Android operating system. Nylux never accesses or stores your biometric data.</li>
+        <li><strong>File Export &amp; Import (JSON, CSV, and .ics):</strong> File access occurs only when you explicitly select a file to import or export your data (such as backups, bank CSVs, or calendar files).</li>
+      </ul>
+
+      <h2>5. Data Retention and Deletion</h2>
+      <p>
+        Because all data is stored locally on your device, you have full control over it. You can permanently delete all data at any time via <strong>Settings → Security &amp; data → Delete all data</strong>, or by uninstalling the app. If you enabled Google Drive backup, you can delete the app's hidden backup data directly from your Google Drive connected apps settings.
+      </p>
+
+      <h2>6. Children's Privacy</h2>
+      <p>
+        Nylux is not directed at children under 13 and does not knowingly collect personal information from children.
+      </p>
+
+      <h2>7. Changes to This Policy</h2>
+      <p>
+        If future versions introduce optional connected features, this policy will be updated accordingly prior to release, with the revision date clearly noted at the top.
+      </p>
+
+      <h2>8. Contact</h2>
+      <p>
+        If you have any questions about this Privacy Policy or the app, please contact:
+        <br />
+        <a href="mailto:nylux.support.rink547@passinbox.com">nylux.support.rink547@passinbox.com</a>
+      </p>
+    </section>
+  </main>
+</body>
+</html>
